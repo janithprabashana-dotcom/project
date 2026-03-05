@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Character Selector</title>
+</head>
+
+<body>
+
+<h2>Select a Character</h2>
+
+<select id="character" onchange="changeImage()">
+    <option value="">--Select Character--</option>
+    <option value="garfield">Garfield</option>
+    <option value="odie">Odie</option>
+    <option value="nermal">Nermal</option>
+    <option value="pooky">Pooky</option>
+    <option value="jon">Jon</option>
+</select>
+
+<br><br>
+
+<img id="displayImage" src="" width="200">
+
+<script>
+
+function changeImage() {
+
+    var character = document.getElementById("character").value;
+
+    if(character !== ""){
+        document.getElementById("displayImage").src = "images/" + character + ".jpg";
+    }
+
+}
+
+</script>
+
+</body>
+</html>
